@@ -1,0 +1,23 @@
+body{
+font-family:Tahoma,sans-serif;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+margin:0;padding:20px;color:white}
+.container{max-width:700px;margin:auto}
+h1{text-align:center;margin-bottom:30px}
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:20px;border-radius:20px;
+margin-bottom:20px;
+box-shadow:0 8px 25px rgba(0,0,0,.3)}
+input,button{
+width:100%;padding:14px;margin:10px 0;
+border:none;border-radius:12px;
+box-sizing:border-box;font-size:16px}
+button{font-weight:bold;cursor:pointer;transition:.3s}
+button:hover{transform:scale(1.03)}
+.result{
+margin-top:10px;
+font-size:20px;
+font-weight:bold;
+text-align:center}

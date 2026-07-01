@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحاسبة العربية الذكية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>الحاسبة العربية الذكية</h1>
+
+<div class="card">
+<h2>🎂 حاسبة العمر</h2>
+<input type="date" id="birthDate">
+<button onclick="calcAge()">احسب العمر</button>
+<div id="ageResult" class="result"></div>
+</div>
+
+<div class="card">
+<h2>📊 حساب النسبة المئوية</h2>
+<input type="number" id="score" placeholder="الدرجة التي حصلت عليها">
+<input type="number" id="total" placeholder="الدرجة الكلية">
+<button onclick="calcPercent()">احسب النسبة</button>
+<div id="percentResult" class="result"></div>
+</div>
+
+<div class="card">
+<h2>🧮 معرفة الرقم الكلي</h2>
+<input type="number" id="value" placeholder="القيمة الحالية">
+<input type="number" id="percent" placeholder="النسبة المئوية">
+<button onclick="calcTotal()">احسب الرقم الكلي</button>
+<div id="totalResult" class="result"></div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
